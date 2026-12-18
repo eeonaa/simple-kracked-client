@@ -20,7 +20,7 @@ class Main {
                 webPreferences: {
                     //preload: pathJoin(import.meta.dirname, 'preload.ts'),
                     spellcheck: false,
-                    nodeIntegration: true,
+                    nodeIntegration: false, // gus said he would kill me if i turned this back on
                     sandbox: false,
                 }
             })
